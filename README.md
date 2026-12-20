@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi everyone, I'm Zurich926
 
-<!--
-**Zurich926/Zurich926** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning by breaking. Data analyst.
 
-Here are some ideas to get you started:
+> Hey all! I'm a backend developer who enjoys baking bread. Native Mandarin, conversational Hungarian. 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Native Swedish, learning Portuguese
+
+### Quick intro
+
+- 🌱 Learning Mandarin and Thai
+- 📍 Based in Seoul Korea
